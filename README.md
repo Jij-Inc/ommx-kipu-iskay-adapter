@@ -5,7 +5,7 @@ This package provides an adapter for [Kipu Iskay quantum optimiser through IBM's
 
 * [ommx-pyscipopt-adapter](https://github.com/Jij-Inc/ommx/tree/main/python/ommx-pyscipopt-adapter)
 * [ommx-dwave-adapter](https://github.com/Jij-Inc/ommx-dwave-adapter)
-* [and more](https://ommx-ja-book.readthedocs.io/ja/latest/user_guide/supported_ommx_adapters.html)
+* [and more](https://ommx-en-book.readthedocs.io/en/latest/user_guide/supported_ommx_adapters.html)
 
 Furthermore, it has rich functionalities such as converting constrained problems into unconstrained ones ([to_qubo](https://jij-inc.github.io/ommx/python/ommx/autoapi/ommx/v1/index.html#ommx.v1.Instance.to_qubo)/[to_hubo](https://jij-inc.github.io/ommx/python/ommx/autoapi/ommx/v1/index.html#ommx.v1.Instance.to_hubo)). All you have got to do is define your original problems in OMMX format. OMMX enables you to convert those problems into QUBO/HUBO ones when needed. For more information, see the [OMMX tutorial](https://jij-inc.github.io/ommx/en/).
 
