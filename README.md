@@ -1,5 +1,5 @@
 # ommx-kipu-iskay-adapter
-This package provides an adapter for [Kipu Iskay quantum optimiser through IBM's Qiskit Functions Catalog](https://quantum.cloud.ibm.com/docs/en/guides/kipu-optimization) from OMMX.
+This package lets you use the [Kipu Iskay quantum optimiser](https://quantum.cloud.ibm.com/docs/en/guides/kipu-optimization) from OMMX through the IBM Quantum Functions Catalog.
 
 [OMMX](https://github.com/Jij-Inc/OMMX) (Open Mathematical programming Modeling eXtension) is an open standard for representing mathematical optimisation problems. It provides a unified interface for defining and solving optimisation problems across different solvers. This means that OMMX makes it easy to compare quantum and classical solvers. For instance, you can use this library to solve problems in OMMX format with quantum algorithms. There are also several other adapters such as for PySCIPOpt (classical) and D-Wave (quantum annealing):
 
@@ -63,7 +63,7 @@ instance.to_qubo(uniform_penalty_weight=2.0)
 ```
 
 #### 2. Solve with Iskay
-Solve your problems with Kipu Iskay quantum optimiser. Note that you must provide credentials to the adapter to connect to the Qiskit Functions Catalog.
+Solve your problems with Kipu Iskay quantum optimiser. Note that you must provide credentials to the adapter to connect to the IBM Quantum Functions Catalog.
 
 * `token`: IBM Quantum API token for authentication.
 * `ibm_instance`: The IBM Quantum instance (CRN) to use.

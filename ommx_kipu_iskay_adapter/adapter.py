@@ -77,7 +77,7 @@ class OMMXKipuIskayAdapter(SolverAdapter):
         job_tags: list[str] | None = None,
         job_pkl_output_name: str | None = None,
     ) -> Solution:
-        """Solve the given ommx.v1.Instance using Iskay by Kipu on Qiskit Function Catalog.
+        """Solve the given ommx.v1.Instance using Iskay by Kipu on the IBM Quantum Function Catalog.
 
         Args:
             ommx_instance (Instance): The ommx.v1.Instance to solve.
